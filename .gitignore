@@ -1,0 +1,18 @@
+# Ignorar ambiente virtual
+venv/
+.env/
+
+# Ignorar arquivos temporários e cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.db
+
+# Ignorar configurações locais do VS Code e outros editores
+.vscode/
+.idea/
+
+# Ignorar arquivos do sistema
+.DS_Store
+Thumbs.db
